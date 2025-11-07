@@ -1,0 +1,4 @@
+qiskit
+pycryptodome
+flask
+web3
